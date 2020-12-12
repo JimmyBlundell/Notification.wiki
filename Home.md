@@ -15,4 +15,5 @@ Lastly, here is the event shown on the calendar itself (look on December 25th):<
 ![](https://github.com/JimmyBlundell/Notification/blob/master/app/screenshots/event-on-calendar.png)<br>
 Followed by what you see when you click on the event itself:<br>
 ![](https://github.com/JimmyBlundell/Notification/blob/master/app/screenshots/event-screen.png)<br><br>
-And there we have it! A complete application that allows you to create events, or notifications, that sync with your google calendar!
+And there we have it! A complete application that allows you to create events, or notifications, that sync with your google calendar!<br><br.
+[Youtube video going over app](https://youtu.be/9HqBmMQp1Rk)
